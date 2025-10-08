@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/demo-db   # Se guardará en ./data/demo-db.mv.db
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update   # Crea/actualiza tablas según las entidades
+    show-sql: true       # Para ver las queries en consola
+    properties:
+      hibernate:
+        format_sql: true
+  h2:
+    console:
+      enabled: true      # Activa la consola H2 en /h2-console

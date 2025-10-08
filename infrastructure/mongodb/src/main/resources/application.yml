@@ -1,0 +1,5 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://cdoblaseng_db_user:XjHwxZQn6yHSdCwR@mongo-test.wvcexil.mongodb.net/?retryWrites=true&w=majority&appName=mongo-test
+      database: userdb
